@@ -46,17 +46,3 @@
     /* FULL image visible */
 }
 
-@media (max-width: 900px) {
-    .generation,
-    .generation.reverse {
-        flex-direction: column;
-        text-align: center;
-    }
-    .gen-text,
-    .gen-images {
-        width: 100%;
-    }
-    .gen-images img {
-        max-width: 100%;
-    }
-}
